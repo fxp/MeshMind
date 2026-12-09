@@ -1,9 +1,9 @@
 module github.com/xiaopingfeng/meshmind/agent
 
-go 1.25.0
+go 1.26
 
 require (
-	github.com/coder/websocket v1.8.14
+	github.com/coder/websocket v1.8.16
 	github.com/nats-io/nats.go v1.52.0
 )
 
